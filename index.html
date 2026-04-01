@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTC_CLICKER // TERMINAL_V9</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="bonus-btn">BONUS</button>
+
+    <div id="main-wrapper">
+        <section id="mining-section">
+            <div id="bonuses-bar">
+                <div class="bar-title">PERKS</div>
+                <div id="bonuses-container">
+                    <div class="bonus-placeholder">[ NO_PERKS_AVAILABLE ]</div>
+                </div>
+            </div>
+
+            <div id="stats-container">
+                <h1>₿ <span id="btc-balance">0.0000000000</span> BTC</h1>
+                <p class="subtitle">Mining Rate: <span id="btc-per-sec">0.0000000000</span> BTC/sec</p>
+            </div>
+
+            <div id="click-zone">
+                <button id="btc-logo-btn">
+                    <img src="bouton.jpg" alt="Mining Button" id="click-image">
+                </button>
+            </div>
+
+            <div id="manual-upgrades">
+                <div style="display: flex; gap: 20px;">
+                    <div class="upgrade-column">
+                        <div class="manual-title">MANUAL_UPGRADES</div>
+                        <button id="upgrade-click-btn" class="manual-btn">
+                            <span class="m-name">SYSTEM_OVERCLOCK</span>
+                            <span class="m-cost">COST: <span id="click-upgrade-cost">0.0000001000</span>BTC</span>
+                            <span class="m-desc">X2 CLICK_POWER</span>
+                        </button>
+                    </div>
+                    <div class="upgrade-column">
+                        <div class="manual-title">PERKS_INVENTORY</div>
+                        <button id="my-perks-btn" class="manual-btn">
+                            <span class="m-name">MY_PERKS</span>
+                            <span class="m-cost">STATUS: ONLINE</span>
+                            <span class="m-desc">VIEW_OWNED_BONUSES</span>
+                        </button>
+                    </div>
+                    <div class="upgrade-column" style="width: 200px;">
+                        <div class="manual-title">SAVE</div>
+                        <div style="display: flex; flex-direction: column; gap: 10px;">
+                            <button id="export-btn" class="manual-btn" style="min-height: 50px; padding: 10px;">
+                                <span class="m-name" style="font-size: 0.6rem;">EXPORT_KEY</span>
+                            </button>
+                            <button id="import-btn" class="manual-btn" style="min-height: 50px; padding: 10px;">
+                                <span class="m-name" style="font-size: 0.6rem;">IMPORT_KEY</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="save-msg">GAME_SAVED</div>
+        </section>
+
+        <section id="shop-section">
+            <h2 class="shop-title">TERMINAL_UPGRADES</h2>
+            
+            <div id="shop-controls">
+                <button class="buy-qty-btn active" data-qty="1">X1</button>
+                <button class="buy-qty-btn" data-qty="10">X10</button>
+                <button class="buy-qty-btn" data-qty="100">X100</button>
+            </div>
+
+            <div id="upgrade-list"></div>
+        </section>
+    </div>
+
+    <div id="perks-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span>OWNED_PERKS_DATABASE</span>
+                <button id="close-perks">X</button>
+            </div>
+            <div id="owned-perks-list"></div>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
